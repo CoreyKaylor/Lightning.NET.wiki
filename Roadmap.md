@@ -1,4 +1,4 @@
 * Integration with custom serializers (Injection of ServiceStack serializers, ProtoBud.NET, etc)
-* Frontend application for accessing LightningDB via REST interface
+* Frontend API for hosting LightningDB via REST
 * Service frameworks integration (WCF, ServiceStack, etc)
 * Integration with ServiceStack's cache
