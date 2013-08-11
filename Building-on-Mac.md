@@ -21,3 +21,5 @@ It's done.
 Then, from the root project directory run either `rake`, or `rake ci`. 
 
 The former will compile and run the tests and the latter will do both and produce in the artfacts directory the nuget package.
+
+P.S. Currently it's a [bug](https://github.com/ilyalukyanov/Lightning.NET/issues/10) which makes compilation fail. A temporary solution could be to remove post build events from projects. And put liblmdb.so into required directories manually. 
